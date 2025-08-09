@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Aabhushan</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/e6a0c6d199.js" crossorigin="anonymous"></script>
+    <link rel="icon" href="public/favicon.jpg"/>
+</head>
+<body>
+    <div id="navbar">
+        <a href="index.html" id="logo">AABHUSHAN</a>
+    </div>
+
+    <div class="login-container">
+        <div class="login-box">
+            <h2>Welcome Back</h2>
+            <p class="subtitle">Login to your account</p>
+            
+            <div class="login-form">
+                <div class="form-group">
+                    <label for="mobile">Mobile Number</label>
+                    <div class="mobile-input">
+                        <span class="country-code">+91</span>
+                        <input type="tel" id="mobile" placeholder="Enter your mobile number" maxlength="10" pattern="[0-9]{10}" required>
+                    </div>
+                </div>
+
+                <div class="otp-section" id="otp-section" style="display: none;">
+                    <div class="form-group">
+                        <label for="otp">Enter OTP</label>
+                        <div class="otp-input">
+                            <input type="text" id="otp" placeholder="Enter 6-digit OTP" maxlength="6" pattern="[0-9]{6}" required>
+                        </div>
+                        <p class="otp-timer" id="otp-timer">Resend OTP in <span id="timer">60</span>s</p>
+                    </div>
+                </div>
+
+                <button id="login-btn" class="login-btn">Send OTP</button>
+                <button id="verify-btn" class="verify-btn" style="display: none;">Verify OTP</button>
+            </div>
+
+            <div class="login-footer">
+                <p>Don't have an account? <a href="signup.html">Sign Up</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html> 

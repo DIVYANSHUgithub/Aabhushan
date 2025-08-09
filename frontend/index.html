@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aabhushan</title>
+   
+    <link rel="stylesheet" href="style.css">
+    <link rel="song" href="song.mp3">
+    <script src="https://kit.fontawesome.com/e6a0c6d199.js" crossorigin="anonymous"></script>
+    <link rel="icon" href="public/favicon.jpg"/>
+</head>
+<body>
+    <div id="navbar">
+        <a id="logo">AABHUSHAN</a>
+        <div class="search-container">
+            <input placeholder="Search jewellery..." id="search-input">
+            <button id="searchbutton"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+        <div class="nav-icons">
+            <i class="fa-regular fa-heart"></i>
+            <div class="user-section">
+                <i class="fa-regular fa-user" id="user-icon"></i>
+                <span id="user-mobile"></span>
+                <button id="logout-btn" style="display: none;">Logout</button>
+            </div>
+            <div class="whatsapp-container">
+                <i class="fa-brands fa-whatsapp" id="whatsapp-icon" data-phone="9555167857" data-message="Hello! I'm interested in your jewellery products."></i>
+                <span class="whatsapp-tooltip">Whatsapp</span>
+            </div>
+            <div class="cart-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span id="cart-count">0</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="strip2">
+        <a class="rut" data-category="all">ALL JEWELLERY</a>
+        <a class="rut" data-category="rings">RINGS</a>
+        <a class="rut" data-category="earrings">EARRINGS</a>
+        <a class="rut" data-category="chains">CHAINS</a>
+        <a class="rut" data-category="gold-coins">GOLD COINS</a>
+        <a class="rut" data-category="necklaces">NECKLACES</a>
+        <a class="rut" data-category="pendants">PENDANTS</a>
+        <a class="rut" data-category="collections">COLLECTIONS</a>
+        <a class="rut" data-category="gifts">GIFTS</a>
+        <a class="rut" data-category="ready-to-ship">READY TO SHIP</a>
+        <a class="rut" data-category="monthly-plan">10+1 MONTHLY PLAN</a>
+        <a class="rut" data-category="store">LOCATE OUR STORE</a>
+    </div>
+
+    <div id="slide">
+        <img src="luxury ring.webp" alt="Featured Collection" id="slideshow">
+    </div>
+
+    <div class="products-container">
+        <h2>Featured Products</h2>
+        <div class="product-grid" id="product-grid">
+            <!-- Products will be loaded dynamically -->
+        </div>
+    </div>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Your Cart</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <p>Total: ₹<span id="cart-total-amount">0</span></p>
+                <button id="checkout-btn">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="first.js"></script>
+    <script src="product-details.js"></script>
+</body>
+</html>
